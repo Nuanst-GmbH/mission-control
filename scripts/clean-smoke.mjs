@@ -11,7 +11,7 @@ const r=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'mc-clean-')
 const child=path.join(r,'independent-project');let live;
 try{
   adopt(child);
-  assert.match(fs.readFileSync(path.join(child,'.agents/skills/mission-control/SKILL.md'),'utf8'),/^---\nname: mission-control/m);
+  assert.match(fs.readFileSync(path.join(child,'.agents/skills/mission-control/SKILL.md'),'utf8'),/^---\r?\nname: mission-control\r?\n/);
   const p=path.join(child,'project');const input=JSON.parse(fs.readFileSync(path.join(p,'pi-export.json')));
   input.observed_at=new Date().toISOString();const exportFile=path.join(p,'new-pi-export.json');fs.writeFileSync(exportFile,JSON.stringify(input));
   live=await listen(path.join(p,'mission-control.json'),0);

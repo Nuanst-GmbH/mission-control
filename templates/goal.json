@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "goal_id": "DEMO-001",
+  "objective": "Qualify a fictional export while preserving a separate approval gate.",
+  "owner": "demo-owner",
+  "scope": "Synthetic example; no deployment or external spend.",
+  "authorization": "Local synthetic work only; owner approval is required for the release gate.",
+  "budget": { "wall_ms": 3600000, "active_ms": 1800000, "closeout_ms": 300000 },
+  "tasks": [
+    { "id": "parse", "title": "Verify sample export", "evidence": "sample-test" },
+    { "id": "approval", "title": "Obtain explicit release approval", "deps": ["parse"], "evidence": "owner-approval", "owner_gate": true },
+    { "id": "docs", "title": "Review onboarding independently", "evidence": "docs-review" }
+  ],
+  "acceptance": ["sample-test", "docs-review", "owner-approval"]
+}

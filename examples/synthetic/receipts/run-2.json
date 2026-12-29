@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "project_id": "orchard-demo",
+  "observed_at": "2026-01-01T10:00:00.000Z",
+  "source_id": "example",
+  "level": "fixture",
+  "run_id": "RUN-002",
+  "attempt": 1,
+  "producer": "fixture-scheduler",
+  "task_id": "SCHEDULE-001",
+  "goal_id": null,
+  "execution_status": "completed",
+  "status": "no_change",
+  "occurrence": {
+    "schedule_id": "SCHEDULE-001",
+    "batch_id": "batch-001",
+    "scheduled_at": "2026-01-01T10:00:00.000Z"
+  },
+  "summary": "No change generated."
+}

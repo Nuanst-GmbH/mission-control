@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mission Control project 1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "profile": {
+          "enum": [
+            "local",
+            "synthetic"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "profile"
+      ]
+    },
+    "entities": {
+      "type": "string"
+    },
+    "receipts": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "maxItems": 96,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 140
+          },
+          "file": {
+            "type": "string",
+            "pattern": "\\.md$"
+          },
+          "shareable": {
+            "const": true
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "file",
+          "shareable"
+        ]
+      }
+    },
+    "stale_after_ms": {
+      "type": "integer",
+      "minimum": 1000
+    }
+  },
+  "required": [
+    "schema_version",
+    "project"
+  ]
+}

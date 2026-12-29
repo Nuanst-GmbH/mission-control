@@ -1,0 +1,14 @@
+{
+  "source_id": "pi-example",
+  "run_id": "RUN-PI-EXAMPLE",
+  "attempt": 1,
+  "task_id": "T-002",
+  "goal_id": "DEMO-001",
+  "phase": "blocked",
+  "observed_at": "2026-01-01T10:00:00.000Z",
+  "fixture": true,
+  "evidence": [
+    "demo-note"
+  ],
+  "summary": "Fictional owner approval is pending."
+}

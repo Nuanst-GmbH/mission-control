@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "orchard-demo",
+    "title": "Synthetic orchard inventory",
+    "profile": "synthetic"
+  },
+  "entities": "project.json",
+  "receipts": "receipts",
+  "stale_after_ms": 90000,
+  "evidence": [
+    {
+      "id": "demo-note",
+      "label": "Synthetic evidence note",
+      "file": "evidence/note.md",
+      "shareable": true
+    }
+  ]
+}

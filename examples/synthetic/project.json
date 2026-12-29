@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "project_id": "orchard-demo",
+  "entities": [
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "overview",
+      "entity_id": "OVERVIEW",
+      "title": "Fictional orchard inventory",
+      "summary": "A made-up example for mapping evidence independently of delivery.",
+      "evidence": [
+        "demo-note"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "milestone",
+      "entity_id": "M1",
+      "title": "Preview milestone",
+      "summary": "Evaluate a small imaginary export project.",
+      "evidence": [
+        "demo-note"
+      ],
+      "axes": {
+        "scope": "proposed"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "requirement",
+      "entity_id": "REQ-001",
+      "title": "Export inventory as CSV",
+      "summary": "Verified on a fictional fixture, not a released product.",
+      "evidence": [
+        "demo-note"
+      ],
+      "requirement_stage": "verified_slice",
+      "axes": {
+        "scope": "approved",
+        "verification": "partial",
+        "delivery": "local_change"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "requirement",
+      "entity_id": "REQ-002",
+      "title": "Accessible preview",
+      "summary": "No linked implementation evidence.",
+      "evidence": [
+        "demo-note"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "task",
+      "entity_id": "T-001",
+      "title": "Validate the export report",
+      "summary": "A parser job completed on a synthetic fixture.",
+      "evidence": [
+        "demo-note"
+      ],
+      "axes": {
+        "execution": "completed",
+        "verification": "reported"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "task",
+      "entity_id": "T-002",
+      "title": "Obtain deployment approval",
+      "summary": "Blocked pending a separate approval.",
+      "evidence": [
+        "demo-note"
+      ],
+      "axes": {
+        "execution": "blocked"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "delivery",
+      "entity_id": "D-001",
+      "title": "Open preview change",
+      "summary": "An open change does not establish deployment.",
+      "evidence": [
+        "demo-note"
+      ],
+      "axes": {
+        "delivery": "pr_open"
+      },
+      "candidate": {
+        "repository": "orchard-demo",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "version": "0.3-preview",
+        "environment": "preview"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "test",
+      "entity_id": "TEST-001",
+      "title": "CSV header smoke",
+      "summary": "Named smoke observation for the preview fixture.",
+      "evidence": [
+        "demo-note"
+      ],
+      "axes": {
+        "verification": "reported"
+      },
+      "candidate": {
+        "repository": "orchard-demo",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "version": "0.3-preview",
+        "environment": "preview"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "risk",
+      "entity_id": "RISK-001",
+      "title": "Compatibility unknown",
+      "summary": "No real mobile environment was tested.",
+      "evidence": [
+        "demo-note"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "decision",
+      "entity_id": "ADR-EXAMPLE",
+      "title": "Keep validation read-only",
+      "summary": "Illustrative decision record.",
+      "evidence": [
+        "demo-note"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "schedule",
+      "entity_id": "SCHEDULE-001",
+      "title": "Daily sample export",
+      "summary": "Synthetic occurrence, not a configured runtime schedule.",
+      "evidence": [
+        "demo-note"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "project_id": "orchard-demo",
+      "observed_at": "2026-01-01T10:00:00.000Z",
+      "source_id": "example",
+      "level": "fixture",
+      "entity_type": "release",
+      "entity_id": "REL-001",
+      "title": "Preview release candidate",
+      "summary": "Owner approval is not recorded.",
+      "evidence": [
+        "demo-note"
+      ],
+      "candidate": {
+        "repository": "orchard-demo",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "version": "0.3-preview",
+        "environment": "preview"
+      },
+      "required_gates": [
+        "smoke",
+        "approval"
+      ],
+      "declared_verdict": "no_go"
+    }
+  ]
+}

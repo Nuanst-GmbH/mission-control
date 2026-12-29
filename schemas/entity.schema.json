@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mission Control entity 1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+    },
+    "level": {
+      "enum": [
+        "fixture",
+        "reported",
+        "verified"
+      ]
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "evidence_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+      },
+      "uniqueItems": true,
+      "maxItems": 96
+    },
+    "candidate": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "repository": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+            },
+            "commit": {
+              "type": "string",
+              "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$"
+            },
+            "environment": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "repository",
+            "commit",
+            "environment",
+            "version"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "summary": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "entity_type": {
+      "enum": [
+        "overview",
+        "milestone",
+        "requirement",
+        "delivery",
+        "test",
+        "risk",
+        "decision",
+        "task",
+        "release",
+        "schedule"
+      ]
+    },
+    "entity_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 140
+    },
+    "axes": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "enum": [
+            "proposed",
+            "approved",
+            "rejected",
+            "superseded",
+            "unknown"
+          ]
+        },
+        "execution": {
+          "enum": [
+            "queued",
+            "running",
+            "blocked",
+            "failed",
+            "completed",
+            "cancelled",
+            "uncertain",
+            "unknown"
+          ]
+        },
+        "verification": {
+          "enum": [
+            "not_tested",
+            "reported",
+            "verified_pass",
+            "verified_fail",
+            "partial",
+            "unknown"
+          ]
+        },
+        "delivery": {
+          "enum": [
+            "not_started",
+            "local_change",
+            "committed",
+            "integrated",
+            "pr_open",
+            "merged",
+            "deployed",
+            "published",
+            "unknown"
+          ]
+        }
+      },
+      "required": []
+    },
+    "required_gates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+      },
+      "uniqueItems": true,
+      "maxItems": 20
+    },
+    "declared_verdict": {
+      "enum": [
+        "go",
+        "no_go",
+        "unknown"
+      ]
+    },
+    "requirement_stage": {
+      "enum": [
+        "unstarted",
+        "linked",
+        "verified_slice",
+        "integrated_slice"
+      ]
+    },
+    "release_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,80}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "release_readiness": {
+      "enum": [
+        "not_recorded",
+        "ready"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "level",
+    "source_id",
+    "observed_at",
+    "entity_type",
+    "entity_id",
+    "title"
+  ]
+}

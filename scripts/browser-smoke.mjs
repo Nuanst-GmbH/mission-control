@@ -39,6 +39,7 @@ try{
   await p.getByRole('link',{name:'Synthetic evidence note'}).first().click();await p.getByText('Release approval',{exact:true}).waitFor();
   await p.getByRole('link',{name:'Raw Markdown'}).click();await p.waitForURL('**/raw');assert.match(await p.locator('body').textContent(),/Fixture only/);
   await p.goto(observer.url+'#operations');await p.getByText(/Validate the export report · completed/).waitFor();
+  assert.match(await p.locator('#entity-T-001 .segments span').nth(3).getAttribute('title'),/Independently verified\. Current: completed/);
   const exportFile=path.join(r,'pi-export.json');const input=JSON.parse(fs.readFileSync(exportFile));input.observed_at=new Date().toISOString();fs.writeFileSync(exportFile,JSON.stringify(input));
   append(exportFile,path.join(r,'receipts'),'orchard-demo');
   const event=p.getByText(/Obtain deployment approval · blocked/);await event.waitFor({timeout:12000});await event.click();

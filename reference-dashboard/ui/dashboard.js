@@ -20,17 +20,26 @@ function evidence(p,ids){
 }
 function stage(p,phase){
   const labels={unstarted:[0,'Not started'],linked:[1,stageNames[0]],verified_slice:[2,stageNames[1]],integrated_slice:[3,stageNames[2]],release_ready:[4,stageNames[3]]};
-  const [n,label]=labels[phase]??labels.unstarted;const box=add(p,'div',null,`progress stage-${n}`);
-  box.title=`Current: ${label}. Not started → ${stageNames.join(' → ')}.`;
-  const meter=add(box,'div',null,'segments');meter.setAttribute('role','img');meter.setAttribute('aria-label',box.title);
-  stageNames.forEach((s,i)=>{const span=add(meter,'span',null,i<n?'reached':'');span.title=`Stage ${i+1}: ${s}. Current: ${label}.`;});add(box,'span',label);
+  const [n,label]=labels[phase]??labels.unstarted;
+  meter(p,n,label,stageNames,phase==='release_ready');
+}
+function meter(p,n,label,names,green=false){
+  const box=add(p,'div',null,`progress${green?' release-ready':''}`);box.title=`Current: ${label}. Stages: ${names.join(' → ')}.`;
+  const bar=add(box,'div',null,'segments');bar.setAttribute('role','img');bar.setAttribute('aria-label',box.title);
+  names.forEach((s,i)=>{const span=add(bar,'span',null,i<n?'reached':'');span.title=`Stage ${i+1}: ${s}. Current: ${label}.`;});add(box,'span',label);
+}
+function taskMeter(p,x){
+  const execution=x.axes.execution;const steps={queued:1,running:2,completed:3};
+  const level=x.level==='verified'&&execution==='completed'&&x.axes.verification==='verified_pass'?4:steps[execution]??0;
+  meter(p,level,title(execution),['Queued','Running','Execution completed','Independently verified']);
 }
 function facts(p,rows){const dl=add(p,'dl');for(const [key,value] of rows){add(dl,'dt',key);add(dl,'dd',value??'Unknown');}}
 function entry(p,x){
   const card=add(p,'article',null,'card');card.id=`entity-${x.entity_id}`;card.tabIndex=-1;
   add(card,'h3',x.title);add(card,'p',`${x.entity_id} · ${title(x.level)}`,'meta');if(x.summary)add(card,'p',x.summary);
   if(x.entity_type==='requirement')stage(card,x.requirement_stage);
-  facts(card,Object.entries(x.axes).map(([k,v])=>[title(k),title(v)]));
+  if(x.entity_type==='task')taskMeter(card,x);
+  facts(card,[...Object.entries(x.axes).map(([k,v])=>[title(k),title(v)]),['Source',x.source_id],['Observed',x.observed_at],['Evidence date',x.evidence_at]]);
   if(x.candidate)facts(card,[['Version',x.candidate.version],['Environment',x.candidate.environment],['Revision',x.candidate.commit]]);
   if(x.release){add(card,'p',`Verdict: ${title(x.release.status).toUpperCase()} · ${x.release.reason}`,'verdict');facts(card,x.release.gates.map(g=>[g.id,title(g.status)]));}
   evidence(card,x.evidence);return card;

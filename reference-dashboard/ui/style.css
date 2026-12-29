@@ -26,7 +26,7 @@ dd { margin:0 0 .25rem 8.5rem; overflow-wrap:anywhere; }
 .segments { display:flex; gap:.25rem; margin-bottom:.2rem; }
 .segments span { height:.65rem; flex:1; border-radius:.2rem; background:#aebdc4; }
 .segments .reached { background:var(--accent); }
-.stage-4 .segments .reached { background:var(--good); }
+.release-ready .segments .reached { background:var(--good); }
 .scroll,pre { overflow:auto; max-width:100%; background:var(--paper); }
 pre { padding:1rem; }
 table { border-collapse:collapse; }

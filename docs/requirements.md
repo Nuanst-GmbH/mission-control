@@ -7,9 +7,9 @@
 | MC-REQ-003 | Reproducible observer, truthful axes, evidence and tooltips | reference dashboard and synthetic/browser checks |
 | MC-REQ-004 | Clean adoption, automatic receipt visibility and durable resume | adoption guide and offline clone smoke |
 | MC-REQ-005 | Candidate-bound checks, isolation and failure recovery | security, release and recovery tests |
-| MC-REQ-006 | Approved license, maintainers, onboarding and CI | contributor path exists; authorization and hosted CI gated |
+| MC-REQ-006 | Approved license, maintainers, onboarding and CI | MIT and maintainer recorded; external merges blocked pending CLA approval |
 | MC-REQ-007 | Static Pages build and verified live revision | local artifact only until live deployment is verified |
 | MC-REQ-008 | Legacy mapping without rewriting history | migration guide |
 | MC-REQ-009 | Canonical Git documentation and Drive-free build/adoption | ADR-007, clean clone without external sources |
 
-Assumptions: development on Windows with isolated Linux test environment; intended Node-based portability beyond verified environments is not support evidence. Authors and maintainers need access to Git, not any private document store. The framework has no default external inference, data export or telemetry. The operator explicitly registers source data under their own permission model. The distribution license and initial maintainership are separate approval gates.
+Assumptions: development on Windows with isolated Linux test environment; intended Node-based portability beyond verified environments is not support evidence. Authors and maintainers need access to Git, not any private document store. The framework has no default external inference, data export or telemetry. The operator explicitly registers source data under their own permission model. Inbound contribution rights remain separate from the approved outbound license and maintainer appointment.

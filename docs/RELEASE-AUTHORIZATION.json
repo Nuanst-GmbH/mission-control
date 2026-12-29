@@ -1,0 +1,11 @@
+{
+  "status": "approved",
+  "license": "MIT",
+  "rights_confirmed": true,
+  "rights_holder": "Nuanst One GmbH",
+  "maintainer": "Nuanst One GmbH",
+  "copyright_notice": "Copyright (c) 2026 Nuanst One GmbH",
+  "owner_authorization_reference": "MC-ADR-005",
+  "scope": "Initial public distribution of the repository and its GitHub Pages site",
+  "external_contributions": "merge-blocked-pending-cla-approval"
+}

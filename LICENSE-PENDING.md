@@ -1,3 +1,0 @@
-# Outbound license pending
-
-This local candidate is not yet approved for public distribution. A permissive MIT license is proposed, not granted. Prior licenses in unrelated repositories do not apply automatically. Confirm copyright holder and notice, authorization for original candidate code and docs, proposed contributor licensing terms, and the accountable initial maintainer; then record the decision in [MC-ADR-005](docs/adr/MC-ADR-005.md) and add the approved LICENSE. Do not publish, upload artifacts publicly or solicit public contributions until the [release policy](docs/release.md) gates are satisfied.

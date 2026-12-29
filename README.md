@@ -2,7 +2,7 @@
 
 A read-only, evidence-driven dashboard and portable operating rules for human and agentic work. Track goals, requirements, delivery, verification and exact release gates without turning task completion into a release claim. No model calls, cloud account, network dependency or extra task database required to run the reference.
 
-**Status:** implementation candidate. Public distribution is gated; see [license status](LICENSE-PENDING.md) and [release policy](docs/release.md). Example data are synthetic.
+Licensed under [MIT](LICENSE) and maintained by **Nuanst One GmbH**. Example data are synthetic. See [release policy](docs/release.md) and [external contribution rules](CONTRIBUTING.md).
 
 ## Quick start
 

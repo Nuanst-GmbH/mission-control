@@ -1,3 +1,5 @@
+External PRs are not mergeable until an approved CLA and assent process are in place. Do not attach signed drafts.
+
 ## Outcome and sources
 
 ## Tests at exact candidate

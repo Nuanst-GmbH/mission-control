@@ -1,9 +1,11 @@
 {
   "name": "mission-control",
-  "version": "0.1.0-candidate.1",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node reference-dashboard/server.mjs",
     "test": "node --test tests/*.test.mjs",
@@ -13,5 +15,6 @@
     "reconcile": "node scripts/reconcile.mjs",
     "goal": "node scripts/goal.mjs",
     "audit": "node scripts/audit.mjs"
-  }
+  },
+  "license": "MIT"
 }

@@ -1,0 +1,13 @@
+name: CLA intake
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  hold:
+    name: cla-intake
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hold PR merges pending CLA approval
+        run: |
+          echo "External contributions cannot be merged until the CLA is legally approved and contributor assent can be verified."
+          exit 1

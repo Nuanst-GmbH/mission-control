@@ -10,3 +10,4 @@ Git is canonical. Preserve superseded decisions and use a new numbered ADR for m
 - [MC-ADR-006 — Prior separation decision](MC-ADR-006.md): Superseded in documentation authority by MC-ADR-007.
 - [MC-ADR-007 — Repository-first and self-contained contribution](MC-ADR-007.md): Accepted.
 - [MC-ADR-008 — Three successive releases and Observer-first scope](MC-ADR-008.md): Accepted.
+- [MC-ADR-009 — Optional web-chat connectors](MC-ADR-009.md): Accepted direction; transport design requires verification.

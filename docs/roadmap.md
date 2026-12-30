@@ -6,7 +6,7 @@ One MIT-licensed, vendor-neutral framework, one shared core, three successive re
 
 | Release | Purpose | Integration and authority |
 |---|---|---|
-| R1 — Observer | Trustworthy visibility of existing agentic work, from a single project to a simple registered project portfolio. | Project-scoped skills and instructions for evidence emission; optional read-only MCP, CLI and adapters; human dashboard is an evidence projection. Never drives execution, approves decisions or alters source workflow. |
+| R1 — Observer | Trustworthy visibility of existing agentic work, from a single project to a simple registered project portfolio. | Project-scoped skills and instructions for evidence emission; optional read-only MCP (local and web-chat connector paths), CLI and adapters; human dashboard is an evidence projection. Never drives execution, approves decisions or alters source workflow. |
 | R2 — Companion | Continuity for vibe coders, solo developers and people switching agents or sessions. | Lightweight project memory, goals, decisions and handoffs; scoped write operations only after an authority ADR. Progressive governance, not mandatory formal process. |
 | R3 — Coordinator | Persistent goal-level coordination across existing coding agents and harnesses. | Goal contracts, dependencies, eligible-work selection, cumulative budgets and acceptance evidence; scoped workflow capabilities. Harnesses continue to execute and dispatch. |
 

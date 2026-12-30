@@ -4,6 +4,10 @@ A read-only, evidence-driven dashboard and portable operating rules for human an
 
 Licensed under [MIT](LICENSE) and maintained by **Nuanst One GmbH**. Example data are synthetic. See [release policy](docs/release.md) and [external contribution rules](CONTRIBUTING.md).
 
+## Release roadmap
+
+Mission Control evolves through three successive releases: **Observer**, **Companion** and **Coordinator**. The first is our current focus, building on v0.1.0; the latter two are planned, not current capabilities. See [roadmap](docs/roadmap.md) and [Observer scope](docs/observer.md).
+
 ## Quick start
 
 Requires Git and Node.js 22 or newer. No package install is needed.

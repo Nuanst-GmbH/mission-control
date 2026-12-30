@@ -1,6 +1,6 @@
 # Roadmap and release policy
 
-Roadmap (proposed): prove the portable starter, then review optional additional adapters and compatibility. A hosted authenticated deployment is a separate design.
+Owner-approved roadmap: [Observer → Companion → Coordinator](roadmap.md). The immediate release campaign is [R1 Observer](observer.md); v0.1.0 is the published technical baseline. Later releases are not in scope and version numbers/dates require candidate evidence. Hosted authenticated deployment is a separate design.
 
 Version runtime releases with SemVer; version standards and schemas explicitly. Preserve migration notes and changelog. Do not assert support from fixtures or promise unverified CI badges.
 

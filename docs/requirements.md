@@ -13,3 +13,7 @@
 | MC-REQ-009 | Canonical Git documentation and Drive-free build/adoption | ADR-007, clean clone without external sources |
 
 Assumptions: development on Windows with isolated Linux test environment; intended Node-based portability beyond verified environments is not support evidence. Authors and maintainers need access to Git, not any private document store. The framework has no default external inference, data export or telemetry. The operator explicitly registers source data under their own permission model. Inbound contribution rights remain separate from the approved outbound license and maintainer appointment.
+
+## Next release
+
+The approved R1 scope and acceptance targets OBS-001–009 are maintained in [Observer scope](observer.md). Existing launch requirements remain binding. Companion and Coordinator are future releases described in the [roadmap](roadmap.md); they do not expand R1 authority.

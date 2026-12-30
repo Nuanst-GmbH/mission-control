@@ -16,4 +16,4 @@ Assumptions: development on Windows with isolated Linux test environment; intend
 
 ## Next release
 
-The approved R1 scope and acceptance targets OBS-001–007 are maintained in [Observer scope](observer.md). Existing launch requirements remain binding. Companion and Coordinator are future releases described in the [roadmap](roadmap.md); they do not expand R1 authority.
+The approved R1 scope and acceptance targets OBS-001–008 are maintained in [Observer scope](observer.md). Existing launch requirements remain binding. Companion and Coordinator are future releases described in the [roadmap](roadmap.md); they do not expand R1 authority.
